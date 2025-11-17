@@ -1,0 +1,14 @@
+{
+  "name": "shopify-excel-sync",
+  "version": "1.0.0",
+  "description": "Sync products from Excel to Shopify via GraphQL API",
+  "main": "shopify-sync.js",
+  "scripts": {
+    "start": "node shopify-sync.js"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "node-fetch": "^2.7.0",
+    "dotenv": "^16.3.1"
+  }
+}
